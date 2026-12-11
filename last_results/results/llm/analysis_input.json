@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-10T16:26:17.969141+00:00",
+    "generated_at": "2026-12-11T17:39:54.698495+00:00",
     "manifest_path": "results/llm/scan_manifest.json"
   },
   "manifest_summary": {
@@ -16,8 +16,8 @@
     },
     "schemathesis": {
       "tests": 11,
-      "failures": 11,
-      "errors": 0,
+      "failures": 10,
+      "errors": 10,
       "skipped": 1
     }
   },
@@ -281,7 +281,118 @@
       ]
     },
     "schemathesis": {
-      "junit_findings": [],
+      "junit_findings": [
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": "/api/pizzerias",
+          "method": "POST",
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: POST /api/pizzerias\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py\", line 129, in run_test\n        test_function(\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py\", line 268, in test_func\n        def test_wrapper(*args: Any, **kwargs: Any) -> Any:\n         ...",
+          "source": "results/schemathesis/junit.xml"
+        },
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": "/api/pizzas",
+          "method": "POST",
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: POST /api/pizzas\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py\", line 129, in run_test\n        test_function(\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py\", line 268, in test_func\n        def test_wrapper(*args: Any, **kwargs: Any) -> Any:\n            ...",
+          "source": "results/schemathesis/junit.xml"
+        },
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": "/api/pizzas/{id}",
+          "method": "PUT",
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: PUT /api/pizzas/{id}\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py\", line 129, in run_test\n        test_function(\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py\", line 268, in test_func\n        def test_wrapper(*args: Any, **kwargs: Any) -> Any:\n        ...",
+          "source": "results/schemathesis/junit.xml"
+        },
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": "/api/pizzerias/{id}",
+          "method": "PUT",
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: PUT /api/pizzerias/{id}\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py\", line 129, in run_test\n        test_function(\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py\", line 268, in test_func\n        def test_wrapper(*args: Any, **kwargs: Any) -> Any:\n     ...",
+          "source": "results/schemathesis/junit.xml"
+        },
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": "/api/pizzas",
+          "method": "GET",
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: GET /api/pizzas\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py\", line 129, in run_test\n        test_function(\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py\", line 268, in test_func\n        def test_wrapper(*args: Any, **kwargs: Any) -> Any:\n             ...",
+          "source": "results/schemathesis/junit.xml"
+        },
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": "/api/pizzas/{id}",
+          "method": "GET",
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: GET /api/pizzas/{id}\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py\", line 129, in run_test\n        test_function(\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py\", line 268, in test_func\n        def test_wrapper(*args: Any, **kwargs: Any) -> Any:\n        ...",
+          "source": "results/schemathesis/junit.xml"
+        },
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": "/api/pizzerias/{id}",
+          "method": "GET",
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: GET /api/pizzerias/{id}\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py\", line 129, in run_test\n        test_function(\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py\", line 268, in test_func\n        def test_wrapper(*args: Any, **kwargs: Any) -> Any:\n     ...",
+          "source": "results/schemathesis/junit.xml"
+        },
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": "/api/pizzas/{id}",
+          "method": "DELETE",
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: DELETE /api/pizzas/{id}\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py\", line 129, in run_test\n        test_function(\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py\", line 268, in test_func\n        def test_wrapper(*args: Any, **kwargs: Any) -> Any:\n     ...",
+          "source": "results/schemathesis/junit.xml"
+        },
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": "/api/pizzerias/{id}",
+          "method": "DELETE",
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: DELETE /api/pizzerias/{id}\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py\", line 129, in run_test\n        test_function(\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py\", line 268, in test_func\n        def test_wrapper(*args: Any, **kwargs: Any) -> Any:\n  ...",
+          "source": "results/schemathesis/junit.xml"
+        },
+        {
+          "scanner": "schemathesis",
+          "target": "api",
+          "url": null,
+          "method": null,
+          "vulnerability": "error",
+          "severity": "unknown",
+          "confidence": "medium",
+          "evidence": "testcase: Stateful tests\ndetails: Runtime Error\n\nmodule 'hypothesis.internal.conjecture.utils' has no attribute 'many'\n\n    Traceback (most recent call last):\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/stateful/_executor.py\", line 225, in execute_state_machine_loop\n        InstrumentedStateMachine.run(settings=hypothesis_settings)\n      File \"/usr/local/lib/python3.12/site-packages/schemathesis/generation/stateful/state_machine.py\", line 280, in run\n        re...",
+          "source": "results/schemathesis/junit.xml"
+        }
+      ],
       "event_samples": [
         {
           "event_type": null,
@@ -289,39 +400,39 @@
         },
         {
           "event_type": null,
-          "excerpt": "{\"PhaseFinished\": {\"id\": \"9df8be3c099d49d386d88736332bd26f\", \"payload\": {\"probes\": [{\"outcome\": \"failure\", \"probe\": {\"name\": \"Supports NULL byte in headers\"}, \"request\": {\"body\": null, \"headers\": {\"Accept\": \"*/*\", \"Accept-Encoding\": \"gzip, deflate\", \"Connection\": \"keep-alive\", \"User-Agent\": \"schemathesis/4.14.2\", \"X-Schemathesis-Probe\": \"Supports NULL byte in headers\", \"X-Schemathesis-Probe-Null\": \"\\u0000\"}, \"method\": \"GET\", \"url\": \"http://host.docker.internal:8080/\"}, \"response\": \"<Response ..."
+          "excerpt": "{\"PhaseFinished\": {\"id\": \"4aeed3392bbd4396bb4bec796721492d\", \"payload\": {\"probes\": [{\"outcome\": \"failure\", \"probe\": {\"name\": \"Supports NULL byte in headers\"}, \"request\": {\"body\": null, \"headers\": {\"Accept\": \"*/*\", \"Accept-Encoding\": \"gzip, deflate\", \"Connection\": \"keep-alive\", \"User-Agent\": \"schemathesis/4.14.2\", \"X-Schemathesis-Probe\": \"Supports NULL byte in headers\", \"X-Schemathesis-Probe-Null\": \"\\u0000\"}, \"method\": \"GET\", \"url\": \"http://host.docker.internal:8080/\"}, \"response\": \"<Response ..."
         },
         {
           "event_type": null,
-          "excerpt": "{\"PhaseStarted\": {\"id\": \"01be925d0b224a56b980a71e2b327159\", \"phase\": {\"is_enabled\": true, \"is_supported\": true, \"name\": \"Schema analysis\"}, \"timestamp\": 1796919810.4689288}}"
+          "excerpt": "{\"PhaseStarted\": {\"id\": \"1edc7cae1493433681405e07f472c611\", \"phase\": {\"is_enabled\": true, \"is_supported\": true, \"name\": \"Schema analysis\"}, \"timestamp\": 1797010789.5768166}}"
         },
         {
           "event_type": null,
-          "excerpt": "{\"PhaseFinished\": {\"id\": \"6ef74edca9464d62aa5f4ddbec3966ed\", \"phase\": {\"is_enabled\": true, \"is_supported\": true, \"name\": \"Schema analysis\"}, \"status\": \"success\", \"timestamp\": 1796919810.4705064}}"
+          "excerpt": "{\"PhaseFinished\": {\"id\": \"3f9dcea34e0b47e8a458897ae317936f\", \"phase\": {\"is_enabled\": true, \"is_supported\": true, \"name\": \"Schema analysis\"}, \"status\": \"success\", \"timestamp\": 1797010789.5780425}}"
         },
         {
           "event_type": null,
-          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.03402124899997716, \"id\": \"db0a885ebce84af8b29201afab15e7a8\", \"is_final\": false, \"phase\": \"Examples\", \"recorder\": {\"cases\": {\"rth7nV\": {\"is_transition_applied\": false, \"value\": {\"body\": {\"address\": 123, \"name\": \"Napoli Centrale\", \"phone\": \"+351912345678\"}, \"id\": \"rth7nV\", \"media_type\": \"application/json\", \"method\": \"POST\", \"path\": \"/api/pizzerias\"}}}, \"checks\": {\"rth7nV\": [{\"name\": \"not_a_server_error\", \"status\": \"success\"}, {\"name\": \"status_code_conform..."
+          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.024814281000033134, \"id\": \"55bfff651b854a0cb5ffe82d42cc0590\", \"is_final\": false, \"phase\": \"Examples\", \"recorder\": {\"cases\": {\"zMupQm\": {\"is_transition_applied\": false, \"value\": {\"body\": {\"address\": 123, \"name\": \"Napoli Centrale\", \"phone\": \"+351912345678\"}, \"id\": \"zMupQm\", \"media_type\": \"application/json\", \"method\": \"POST\", \"path\": \"/api/pizzerias\"}}}, \"checks\": {\"zMupQm\": [{\"name\": \"not_a_server_error\", \"status\": \"success\"}, {\"name\": \"status_code_confor..."
         },
         {
           "event_type": null,
-          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.005264823000004526, \"id\": \"0252fb0954ca440d844e14224b497b81\", \"is_final\": false, \"phase\": \"Examples\", \"recorder\": {\"cases\": {\"kp2pXR\": {\"is_transition_applied\": false, \"value\": {\"body\": {\"ingredients\": \"Tomato, mozzarella, basil\", \"isAvailable\": true, \"name\": \"Margherita\", \"photoUrl\": \"https://example.com/pizzas/margherita.jpg\", \"pizzeriaId\": 1, \"price\": 12.5, \"size\": \"medium\"}, \"id\": \"kp2pXR\", \"media_type\": \"application/json\", \"method\": \"POST\", \"path\":..."
+          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.0042465479999691524, \"id\": \"34c42b168bf647bd88255e2be43a75c9\", \"is_final\": false, \"phase\": \"Examples\", \"recorder\": {\"cases\": {\"5ktSMv\": {\"is_transition_applied\": false, \"value\": {\"body\": {\"ingredients\": \"Tomato, mozzarella, basil\", \"isAvailable\": true, \"name\": \"Margherita\", \"photoUrl\": \"https://example.com/pizzas/margherita.jpg\", \"pizzeriaId\": 1, \"price\": 12.5, \"size\": \"medium\"}, \"id\": \"5ktSMv\", \"media_type\": \"application/json\", \"method\": \"POST\", \"path\"..."
         },
         {
           "event_type": null,
-          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.005752386000040133, \"id\": \"c46aed3624d0406daa096db45c04404b\", \"is_final\": false, \"phase\": \"Examples\", \"recorder\": {\"cases\": {\"oiX9b7\": {\"is_transition_applied\": false, \"value\": {\"body\": {\"ingredients\": \"Tomato, mozzarella, basil\", \"isAvailable\": true, \"name\": \"Margherita\", \"photoUrl\": \"https://example.com/pizzas/margherita.jpg\", \"pizzeriaId\": 1, \"price\": 12.5, \"size\": \"medium\"}, \"id\": \"oiX9b7\", \"media_type\": \"application/json\", \"method\": \"PUT\", \"path\": ..."
+          "excerpt": "{\"SuiteFinished\": {\"id\": \"e5dc5991933a48fd8370e43531284d6e\", \"phase\": \"Examples\", \"status\": \"failure\", \"timestamp\": 1797010790.4874055}}"
         },
         {
           "event_type": null,
-          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.008355999000002612, \"id\": \"5aea420dd76d4dc18f97e06a288c026e\", \"is_final\": false, \"phase\": \"Examples\", \"recorder\": {\"cases\": {\"KX3wsY\": {\"is_transition_applied\": false, \"value\": {\"body\": {\"address\": 123, \"name\": \"Napoli Centrale\", \"phone\": \"+351912345678\"}, \"id\": \"KX3wsY\", \"media_type\": \"application/json\", \"method\": \"PUT\", \"path\": \"/api/pizzerias/{id}\", \"path_parameters\": {\"id\": 1}}}, \"OIJ1Iq\": {\"is_transition_applied\": false, \"value\": {\"body\": {\"address..."
+          "excerpt": "{\"PhaseFinished\": {\"id\": \"22d61727d58b4df19867c86d79bbc700\", \"phase\": {\"is_enabled\": true, \"is_supported\": true, \"name\": \"Examples\"}, \"status\": \"failure\", \"timestamp\": 1797010790.487439}}"
         },
         {
           "event_type": null,
-          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.007265677000020787, \"id\": \"4cac6c937d40404c9be5e99176aebe79\", \"is_final\": false, \"phase\": \"Examples\", \"recorder\": {\"cases\": {\"34nGQp\": {\"is_transition_applied\": false, \"value\": {\"id\": \"34nGQp\", \"method\": \"GET\", \"path\": \"/api/pizzas\", \"query\": {\"pizzeriaId\": 320}}}, \"5IY4Kl\": {\"is_transition_applied\": false, \"value\": {\"id\": \"5IY4Kl\", \"method\": \"GET\", \"path\": \"/api/pizzas\", \"query\": {\"pizzeriaId\": 1}}}}, \"checks\": {\"34nGQp\": [{\"name\": \"not_a_server_error\"..."
+          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.08952885799999422, \"id\": \"9c3baae972cf479e9f4ccd64737d3781\", \"is_final\": false, \"phase\": \"Coverage\", \"recorder\": {\"cases\": {\"1xV72o\": {\"is_transition_applied\": false, \"value\": {\"body\": {\"address\": false, \"name\": \"Napoli Centrale\", \"phone\": \"+351912345678\"}, \"id\": \"1xV72o\", \"media_type\": \"application/json\", \"method\": \"POST\", \"path\": \"/api/pizzerias\"}}, \"4FhZgl\": {\"is_transition_applied\": false, \"value\": {\"body\": {\"address\": [null, null], \"name\": \"Napoli ..."
         },
         {
           "event_type": null,
-          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.004321097000001828, \"id\": \"1abb9e3ccc284328aced5baef259c3ae\", \"is_final\": false, \"phase\": \"Examples\", \"recorder\": {\"cases\": {\"nZggeD\": {\"is_transition_applied\": false, \"value\": {\"id\": \"nZggeD\", \"method\": \"GET\", \"path\": \"/api/pizzas/{id}\", \"path_parameters\": {\"id\": 1}}}}, \"checks\": {\"nZggeD\": [{\"name\": \"not_a_server_error\", \"status\": \"success\"}, {\"name\": \"status_code_conformance\", \"status\": \"success\"}, {\"name\": \"content_type_conformance\", \"status\": \"succ..."
+          "excerpt": "{\"ScenarioFinished\": {\"elapsed_time\": 0.02518841500000235, \"id\": \"f78a9f3f81ae42e78ec5597da6356a5b\", \"is_final\": false, \"phase\": \"Coverage\", \"recorder\": {\"cases\": {\"9a8jaM\": {\"is_transition_applied\": false, \"value\": {\"id\": \"9a8jaM\", \"method\": \"GET\", \"path\": \"/api/pizzerias\"}}, \"ByjYh2\": {\"is_transition_applied\": false, \"value\": {\"id\": \"ByjYh2\", \"method\": \"DELETE\", \"path\": \"/api/pizzerias\"}}, \"DTZt5F\": {\"is_transition_applied\": false, \"value\": {\"id\": \"DTZt5F\", \"method\": \"OPTIONS\", \"path\": \"/ap..."
         }
       ]
     }
