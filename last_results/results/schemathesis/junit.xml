@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<testsuites disabled="0" errors="10" failures="10" tests="11" time="2.1027177789998746">
-	<testsuite disabled="0" errors="10" failures="10" name="schemathesis" skipped="1" tests="11" time="2.1027177789998746" hostname="214d19ea49ff">
-		<testcase name="POST /api/pizzerias" time="0.298289">
-			<failure type="failure" message="1. Test Case ID: Bx59WT
+<testsuites disabled="0" errors="10" failures="11" tests="11" time="2.0138364169999363">
+	<testsuite disabled="0" errors="10" failures="11" name="schemathesis" skipped="1" tests="11" time="2.0138364169999363" hostname="6022b285bbc3">
+		<testcase name="POST /api/pizzerias" time="0.236688">
+			<failure type="failure" message="1. Test Case ID: ucJgbv
 
 - Response violates schema
 
@@ -28,7 +28,7 @@
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias"/>
-			<failure type="failure" message="1. Test Case ID: Bx59WT
+			<failure type="failure" message="1. Test Case ID: ucJgbv
 
 - Response violates schema
 
@@ -55,11 +55,11 @@ Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias
 
-2. Test Case ID: 3v1RiS
+2. Test Case ID: 5PgzpV
 
 - Response violates schema
 
-    &quot;2026-12-13T15:33:28.603976261&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:53:44.724247326&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -72,17 +72,17 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-13T15:33:28.603976261&quot;
+        &quot;2026-12-14T16:53:44.724247326&quot;
 
 [400] Bad Request:
 
-    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-13T15:33:28.603976261&quot;,&quot;status&quot;:400}`
+    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:44.724247326&quot;,&quot;status&quot;:400}`
 
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias
 
-3. Test Case ID: rUnBv4
+3. Test Case ID: zziryt
 
 - Response violates schema
 
@@ -114,7 +114,7 @@ Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: null}' http://host.docker.internal:8080/api/pizzerias
 
-4. Test Case ID: jmpMrH
+4. Test Case ID: ltQHuB
 
 - Response violates schema
 
@@ -165,12 +165,12 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
              ^^^^^^^
     AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
 		</testcase>
-		<testcase name="GET /api/pizzerias" time="0.076212">
-			<failure type="failure" message="1. Test Case ID: hJSOPx
+		<testcase name="GET /api/pizzerias" time="0.054952">
+			<failure type="failure" message="1. Test Case ID: QzvKr6
 
 - Response violates schema
 
-    &quot;2026-12-13T15:29:56&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:50:24&quot; is not a &quot;date-time&quot;
 
     Schema at /components/schemas/Pizzeria/properties/createdAt:
 
@@ -183,20 +183,20 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
     Value:
 
-        &quot;2026-12-13T15:29:56&quot;
+        &quot;2026-12-14T16:50:24&quot;
 
 [200] OK:
 
-    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:&quot;Avenida da Liberdade 22, Lisboa&quot;,&quot;phone&quot;:&quot;+351 210 200 200&quot;,&quot;createdAt&quot;:&quot;2026-12-13T15:29:56&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-13T15:29:57&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-13T15:31:02&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-13T15:31:03&quot;},{&quot;id&quot;:6,&quot;n // Output truncated...`
+    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:&quot;Avenida da Liberdade 22, Lisboa&quot;,&quot;phone&quot;:&quot;+351 210 200 200&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:6,&quot;n // Output truncated...`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
-			<failure type="failure" message="1. Test Case ID: hJSOPx
+			<failure type="failure" message="1. Test Case ID: QzvKr6
 
 - Response violates schema
 
-    &quot;2026-12-13T15:29:56&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:50:24&quot; is not a &quot;date-time&quot;
 
     Schema at /components/schemas/Pizzeria/properties/createdAt:
 
@@ -209,23 +209,23 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-13T15:29:56&quot;
+        &quot;2026-12-14T16:50:24&quot;
 
 [200] OK:
 
-    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:&quot;Avenida da Liberdade 22, Lisboa&quot;,&quot;phone&quot;:&quot;+351 210 200 200&quot;,&quot;createdAt&quot;:&quot;2026-12-13T15:29:56&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-13T15:29:57&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-13T15:31:02&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-13T15:31:03&quot;},{&quot;id&quot;:6,&quot;n // Output truncated...`
+    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:&quot;Avenida da Liberdade 22, Lisboa&quot;,&quot;phone&quot;:&quot;+351 210 200 200&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:6,&quot;n // Output truncated...`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
 			<skipped type="skipped">Hypothesis has been told to run no test cases for this test.</skipped>
 		</testcase>
-		<testcase name="POST /api/pizzas" time="0.337187">
-			<failure type="failure" message="1. Test Case ID: yLGnJB
+		<testcase name="POST /api/pizzas" time="0.272908">
+			<failure type="failure" message="1. Test Case ID: 55nyv7
 
 - Response violates schema
 
-    &quot;2026-12-13T15:33:27.229542059&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:53:43.421860957&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -238,20 +238,20 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-13T15:33:27.229542059&quot;
+        &quot;2026-12-14T16:53:43.421860957&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-13T15:33:27.229542059&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:43.421860957&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Margherita&quot;, &quot;ingredients&quot;: &quot;Tomato, mozzarella, basil&quot;, &quot;pizzeriaId&quot;: 1, &quot;price&quot;: 12.5, &quot;size&quot;: &quot;medium&quot;, &quot;isAvailable&quot;: true, &quot;photoUrl&quot;: &quot;https://example.com/pizzas/margherita.jpg&quot;}' http://host.docker.internal:8080/api/pizzas"/>
-			<failure type="failure" message="1. Test Case ID: yLGnJB
+			<failure type="failure" message="1. Test Case ID: 55nyv7
 
 - Response violates schema
 
-    &quot;2026-12-13T15:33:27.229542059&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:53:43.421860957&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -264,11 +264,11 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-13T15:33:27.229542059&quot;
+        &quot;2026-12-14T16:53:43.421860957&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-13T15:33:27.229542059&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:43.421860957&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
@@ -308,12 +308,12 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
              ^^^^^^^
     AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
 		</testcase>
-		<testcase name="PUT /api/pizzas/{id}" time="0.290750">
-			<failure type="failure" message="1. Test Case ID: 14eb5H
+		<testcase name="PUT /api/pizzas/{id}" time="0.234760">
+			<failure type="failure" message="1. Test Case ID: vThU2L
 
 - Response violates schema
 
-    &quot;2026-12-13T15:33:29.857362148&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:53:45.694533297&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -326,11 +326,11 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
     Value:
 
-        &quot;2026-12-13T15:33:29.857362148&quot;
+        &quot;2026-12-14T16:53:45.694533297&quot;
 
 [400] Bad Request:
 
-    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;size: must not be null&quot;,&quot;timestamp&quot;:&quot;2026-12-13T15:33:29.857362148&quot;,&quot;status&quot;:400}`
+    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;size: must not be null&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:45.694533297&quot;,&quot;status&quot;:400}`
 
 Reproduce with:
 
@@ -415,12 +415,12 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
              ^^^^^^^
     AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
 		</testcase>
-		<testcase name="PUT /api/pizzerias/{id}" time="0.186146">
-			<failure type="failure" message="1. Test Case ID: 4p0MrA
+		<testcase name="PUT /api/pizzerias/{id}" time="0.156707">
+			<failure type="failure" message="1. Test Case ID: ntG1P9
 
 - Response violates schema
 
-    &quot;2026-12-13T15:33:30.786190549&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:53:46.418970766&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -433,11 +433,11 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
     Value:
 
-        &quot;2026-12-13T15:33:30.786190549&quot;
+        &quot;2026-12-14T16:53:46.418970766&quot;
 
 [400] Bad Request:
 
-    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-13T15:33:30.786190549&quot;,&quot;status&quot;:400}`
+    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:46.418970766&quot;,&quot;status&quot;:400}`
 
 Reproduce with:
 
@@ -522,12 +522,12 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
              ^^^^^^^
     AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
 		</testcase>
-		<testcase name="GET /api/pizzas" time="0.104122">
-			<failure type="failure" message="1. Test Case ID: MarhO6
+		<testcase name="GET /api/pizzas" time="0.071428">
+			<failure type="failure" message="1. Test Case ID: Y4fa12
 
 - Response violates schema
 
-    &quot;2026-12-13T15:29:57&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:50:24&quot; is not a &quot;date-time&quot;
 
     Schema at /components/schemas/Pizza/properties/createdAt:
 
@@ -540,7 +540,7 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
     Value:
 
-        &quot;2026-12-13T15:29:57&quot;
+        &quot;2026-12-14T16:50:24&quot;
 
 - API accepted schema-violating request
 
@@ -550,7 +550,7 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [200] OK:
 
-    `[{&quot;id&quot;:3,&quot;name&quot;:&quot;Pepperoni&quot;,&quot;ingredients&quot;:&quot;Tomato, mozzarella, pepperoni&quot;,&quot;price&quot;:11.00,&quot;size&quot;:&quot;large&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:&quot;https://images.unsplash.com/photo-1513104890138-7c749659a591&quot;,&quot;createdAt&quot;:&quot;2026-12-13T15:29:57&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:4,&quot;name&quot;:&quot;Quattro Formaggi&quot;,&quot;ingredients&quot;:&quot;Mozzarella, gorgonzola, parmesan, provolone&quot;,&quot;price&quot;:12.40,&quot;size&quot;:&quot;medium&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-13T15:29:57&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:5,&quot;name&quot;:&quot;Vegetariana&quot;,&quot;ingredients&quot;:&quot;Tomato, mozza // Output truncated...`
+    `[{&quot;id&quot;:3,&quot;name&quot;:&quot;Pepperoni&quot;,&quot;ingredients&quot;:&quot;Tomato, mozzarella, pepperoni&quot;,&quot;price&quot;:11.00,&quot;size&quot;:&quot;large&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:&quot;https://images.unsplash.com/photo-1513104890138-7c749659a591&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:4,&quot;name&quot;:&quot;Quattro Formaggi&quot;,&quot;ingredients&quot;:&quot;Mozzarella, gorgonzola, parmesan, provolone&quot;,&quot;price&quot;:12.40,&quot;size&quot;:&quot;medium&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:5,&quot;name&quot;:&quot;Vegetariana&quot;,&quot;ingredients&quot;:&quot;Tomato, mozza // Output truncated...`
 
 Reproduce with:
 
@@ -620,8 +620,8 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
              ^^^^^^^
     AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
 		</testcase>
-		<testcase name="GET /api/pizzas/{id}" time="0.090338">
-			<failure type="failure" message="1. Test Case ID: 2gze5Z
+		<testcase name="GET /api/pizzas/{id}" time="0.063364">
+			<failure type="failure" message="1. Test Case ID: fv6nh5
 
 - Undocumented HTTP status code
 
@@ -630,17 +630,17 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [400] Bad Request:
 
-    `{&quot;timestamp&quot;:&quot;2026-12-13T15:33:31.588Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
+    `{&quot;timestamp&quot;:&quot;2026-12-14T16:53:47.048Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzas/null%2Cnull
 
-2. Test Case ID: f9tVcN
+2. Test Case ID: fJedVM
 
 - Response violates schema
 
-    &quot;2026-12-13T15:33:31.603105138&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:53:47.060508324&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -653,11 +653,11 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-13T15:33:31.603105138&quot;
+        &quot;2026-12-14T16:53:47.060508324&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-13T15:33:31.603105138&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:47.060508324&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
@@ -742,8 +742,8 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
              ^^^^^^^
     AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
 		</testcase>
-		<testcase name="GET /api/pizzerias/{id}" time="0.125531">
-			<failure type="failure" message="1. Test Case ID: Te4dZO
+		<testcase name="GET /api/pizzerias/{id}" time="0.093474">
+			<failure type="failure" message="1. Test Case ID: 5jIs8w
 
 - Undocumented HTTP status code
 
@@ -752,17 +752,17 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [400] Bad Request:
 
-    `{&quot;timestamp&quot;:&quot;2026-12-13T15:33:32.332Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
+    `{&quot;timestamp&quot;:&quot;2026-12-14T16:53:47.601Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzerias/null%2Cnull
 
-2. Test Case ID: HSsJSi
+2. Test Case ID: axZV01
 
 - Response violates schema
 
-    &quot;2026-12-13T15:33:32.347005595&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:53:47.612850731&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -775,11 +775,11 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-13T15:33:32.347005595&quot;
+        &quot;2026-12-14T16:53:47.612850731&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-13T15:33:32.347005595&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:47.612850731&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
@@ -864,8 +864,8 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
              ^^^^^^^
     AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
 		</testcase>
-		<testcase name="DELETE /api/pizzas/{id}" time="0.086988">
-			<failure type="failure" message="1. Test Case ID: oNKzCm
+		<testcase name="DELETE /api/pizzas/{id}" time="0.110819">
+			<failure type="failure" message="1. Test Case ID: 1Hba1v
 
 - Undocumented HTTP status code
 
@@ -874,17 +874,17 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [400] Bad Request:
 
-    `{&quot;timestamp&quot;:&quot;2026-12-13T15:33:32.996Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
+    `{&quot;timestamp&quot;:&quot;2026-12-14T16:53:48.149Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
 
 Reproduce with:
 
     curl -X DELETE http://host.docker.internal:8080/api/pizzas/null%2Cnull
 
-2. Test Case ID: DBxccn
+2. Test Case ID: Tic2YV
 
 - Response violates schema
 
-    &quot;2026-12-13T15:33:33.013763627&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:53:48.161459933&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -897,11 +897,11 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-13T15:33:33.013763627&quot;
+        &quot;2026-12-14T16:53:48.161459933&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-13T15:33:33.013763627&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:48.161459933&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
@@ -986,8 +986,8 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
              ^^^^^^^
     AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
 		</testcase>
-		<testcase name="DELETE /api/pizzerias/{id}" time="0.088151">
-			<failure type="failure" message="1. Test Case ID: PA70YV
+		<testcase name="DELETE /api/pizzerias/{id}" time="0.067415">
+			<failure type="failure" message="1. Test Case ID: MNTYPl
 
 - Undocumented HTTP status code
 
@@ -996,17 +996,17 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [400] Bad Request:
 
-    `{&quot;timestamp&quot;:&quot;2026-12-13T15:33:33.735Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
+    `{&quot;timestamp&quot;:&quot;2026-12-14T16:53:48.666Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
 
 Reproduce with:
 
     curl -X DELETE http://host.docker.internal:8080/api/pizzerias/null%2Cnull
 
-2. Test Case ID: JB8vS3
+2. Test Case ID: uLXo11
 
 - Response violates schema
 
-    &quot;2026-12-13T15:33:33.750824516&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-14T16:53:48.677224549&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -1019,11 +1019,11 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-13T15:33:33.750824516&quot;
+        &quot;2026-12-14T16:53:48.677224549&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-13T15:33:33.750824516&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:48.677224549&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
@@ -1108,7 +1108,137 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
              ^^^^^^^
     AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
 		</testcase>
-		<testcase name="Stateful tests" time="0.419002">
+		<testcase name="Stateful tests" time="0.651321">
+			<failure type="failure" message="1. Test Case ID: r8YDpN
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;}`
+
+Reproduce with:
+
+    curl -X GET -H 'Content-Type: application/json' http://host.docker.internal:8080/api/pizzerias
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Roma Antica&quot;}' http://host.docker.internal:8080/api/pizzerias/2"/>
+			<failure type="failure" message="1. Test Case ID: r8YDpN
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;}`
+
+Reproduce with:
+
+    curl -X GET -H 'Content-Type: application/json' http://host.docker.internal:8080/api/pizzerias
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Roma Antica&quot;}' http://host.docker.internal:8080/api/pizzerias/2
+
+2. Test Case ID: 2ubpcQ
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;http://www.google.com:80/&quot;,&quot;address&quot;: // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: r8YDpN
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;}`
+
+Reproduce with:
+
+    curl -X GET -H 'Content-Type: application/json' http://host.docker.internal:8080/api/pizzerias
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Roma Antica&quot;}' http://host.docker.internal:8080/api/pizzerias/2
+
+2. Test Case ID: 2ubpcQ
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;http://www.google.com:80/&quot;,&quot;address&quot;: // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
 			<error type="error">Runtime Error
 
 module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
