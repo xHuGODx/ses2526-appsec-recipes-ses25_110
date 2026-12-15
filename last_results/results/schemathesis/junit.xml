@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<testsuites disabled="0" errors="10" failures="11" tests="11" time="2.0138364169999363">
-	<testsuite disabled="0" errors="10" failures="11" name="schemathesis" skipped="1" tests="11" time="2.0138364169999363" hostname="6022b285bbc3">
-		<testcase name="POST /api/pizzerias" time="0.236688">
-			<failure type="failure" message="1. Test Case ID: ucJgbv
+<testsuites disabled="0" errors="0" failures="11" tests="11" time="116.93628951199929">
+	<testsuite disabled="0" errors="0" failures="11" name="schemathesis" skipped="1" tests="11" time="116.93628951199929" hostname="8eeb964fe3ce">
+		<testcase name="POST /api/pizzerias" time="6.357058">
+			<failure type="failure" message="1. Test Case ID: HRkTst
 
 - Response violates schema
 
@@ -23,12 +23,12 @@
 
 [201] Created:
 
-    `{&quot;id&quot;:320,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:null}`
+    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:null}`
 
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias"/>
-			<failure type="failure" message="1. Test Case ID: ucJgbv
+			<failure type="failure" message="1. Test Case ID: HRkTst
 
 - Response violates schema
 
@@ -49,17 +49,17 @@ Reproduce with:
 
 [201] Created:
 
-    `{&quot;id&quot;:320,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:null}`
+    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:null}`
 
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias
 
-2. Test Case ID: 5PgzpV
+2. Test Case ID: KpsqwG
 
 - Response violates schema
 
-    &quot;2026-12-14T16:53:44.724247326&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-15T21:14:21.109484598&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -72,17 +72,17 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-14T16:53:44.724247326&quot;
+        &quot;2026-12-15T21:14:21.109484598&quot;
 
 [400] Bad Request:
 
-    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:44.724247326&quot;,&quot;status&quot;:400}`
+    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:21.109484598&quot;,&quot;status&quot;:400}`
 
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias
 
-3. Test Case ID: zziryt
+3. Test Case ID: hdf92M
 
 - Response violates schema
 
@@ -108,13 +108,13 @@ Reproduce with:
 
 [201] Created:
 
-    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:null}`
+    `{&quot;id&quot;:322,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:null}`
 
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: null}' http://host.docker.internal:8080/api/pizzerias
 
-4. Test Case ID: ltQHuB
+4. Test Case ID: X39S8F
 
 - Response violates schema
 
@@ -134,43 +134,144 @@ Reproduce with:
 
 [201] Created:
 
-    `{&quot;id&quot;:324,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:null,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:null}`
+    `{&quot;id&quot;:325,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:null,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:null}`
 
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: null, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias"/>
-			<error type="error">Runtime Error
-
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
-
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py&quot;, line 129, in run_test
-        test_function(
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py&quot;, line 268, in test_func
-        def test_wrapper(*args: Any, **kwargs: Any) -&gt; Any:
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 229, in openapi_cases
-        body_result = draw(strategy)
-                      ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
-		</testcase>
-		<testcase name="GET /api/pizzerias" time="0.054952">
-			<failure type="failure" message="1. Test Case ID: QzvKr6
+			<failure type="failure" message="1. Test Case ID: HRkTst
 
 - Response violates schema
 
-    &quot;2026-12-14T16:50:24&quot; is not a &quot;date-time&quot;
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/createdAt:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;description&quot;: &quot;Creation timestamp&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12&quot;
+        }
+
+    Value:
+
+        null
+
+[201] Created:
+
+    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:null}`
+
+Reproduce with:
+
+    curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: KpsqwG
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:21.109484598&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:21.109484598&quot;
+
+[400] Bad Request:
+
+    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:21.109484598&quot;,&quot;status&quot;:400}`
+
+Reproduce with:
+
+    curl -X POST -H 'Content-Type: application/json' -d '{&quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias
+
+3. Test Case ID: hdf92M
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/phone:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Contact phone number&quot;,
+            &quot;example&quot;: &quot;+351912345678&quot;
+        }
+
+    Value:
+
+        null
+
+- API accepted schema-violating request
+
+    Invalid data should have been rejected
+    Expected: 400, 401, 403, 404, 406, 422, 428, 5xx
+    Invalid component: in body - object with invalid 'phone' value: Incorrect type
+
+[201] Created:
+
+    `{&quot;id&quot;:322,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:null}`
+
+Reproduce with:
+
+    curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: null}' http://host.docker.internal:8080/api/pizzerias
+
+4. Test Case ID: X39S8F
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[201] Created:
+
+    `{&quot;id&quot;:325,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:null,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:null}`
+
+Reproduce with:
+
+    curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: null, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias
+
+5. Test Case ID: F5m7UQ
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:27.245716105&quot;,&quot;status&quot;:400}`
+
+Reproduce with:
+
+    curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;&quot;}' http://host.docker.internal:8080/api/pizzerias"/>
+		</testcase>
+		<testcase name="GET /api/pizzerias" time="0.249238">
+			<failure type="failure" message="1. Test Case ID: nkk0iY
+
+- Response violates schema
+
+    &quot;2026-12-15T21:10:53&quot; is not a &quot;date-time&quot;
 
     Schema at /components/schemas/Pizzeria/properties/createdAt:
 
@@ -183,20 +284,20 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
     Value:
 
-        &quot;2026-12-14T16:50:24&quot;
+        &quot;2026-12-15T21:10:53&quot;
 
 [200] OK:
 
-    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:&quot;Avenida da Liberdade 22, Lisboa&quot;,&quot;phone&quot;:&quot;+351 210 200 200&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:6,&quot;n // Output truncated...`
+    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:&quot;Avenida da Liberdade 22, Lisboa&quot;,&quot;phone&quot;:&quot;+351 210 200 200&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:6,&quot;n // Output truncated...`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
-			<failure type="failure" message="1. Test Case ID: QzvKr6
+			<failure type="failure" message="1. Test Case ID: nkk0iY
 
 - Response violates schema
 
-    &quot;2026-12-14T16:50:24&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-15T21:10:53&quot; is not a &quot;date-time&quot;
 
     Schema at /components/schemas/Pizzeria/properties/createdAt:
 
@@ -209,23 +310,23 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-14T16:50:24&quot;
+        &quot;2026-12-15T21:10:53&quot;
 
 [200] OK:
 
-    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:&quot;Avenida da Liberdade 22, Lisboa&quot;,&quot;phone&quot;:&quot;+351 210 200 200&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:6,&quot;n // Output truncated...`
+    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:&quot;Avenida da Liberdade 22, Lisboa&quot;,&quot;phone&quot;:&quot;+351 210 200 200&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:6,&quot;n // Output truncated...`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
 			<skipped type="skipped">Hypothesis has been told to run no test cases for this test.</skipped>
 		</testcase>
-		<testcase name="POST /api/pizzas" time="0.272908">
-			<failure type="failure" message="1. Test Case ID: 55nyv7
+		<testcase name="POST /api/pizzas" time="9.142672">
+			<failure type="failure" message="1. Test Case ID: i7cIVQ
 
 - Response violates schema
 
-    &quot;2026-12-14T16:53:43.421860957&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-15T21:14:19.395175161&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -238,20 +339,20 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-14T16:53:43.421860957&quot;
+        &quot;2026-12-15T21:14:19.395175161&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:43.421860957&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:19.395175161&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Margherita&quot;, &quot;ingredients&quot;: &quot;Tomato, mozzarella, basil&quot;, &quot;pizzeriaId&quot;: 1, &quot;price&quot;: 12.5, &quot;size&quot;: &quot;medium&quot;, &quot;isAvailable&quot;: true, &quot;photoUrl&quot;: &quot;https://example.com/pizzas/margherita.jpg&quot;}' http://host.docker.internal:8080/api/pizzas"/>
-			<failure type="failure" message="1. Test Case ID: 55nyv7
+			<failure type="failure" message="1. Test Case ID: i7cIVQ
 
 - Response violates schema
 
-    &quot;2026-12-14T16:53:43.421860957&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-15T21:14:19.395175161&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -264,56 +365,20 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-14T16:53:43.421860957&quot;
+        &quot;2026-12-15T21:14:19.395175161&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:43.421860957&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:19.395175161&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
     curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Margherita&quot;, &quot;ingredients&quot;: &quot;Tomato, mozzarella, basil&quot;, &quot;pizzeriaId&quot;: 1, &quot;price&quot;: 12.5, &quot;size&quot;: &quot;medium&quot;, &quot;isAvailable&quot;: true, &quot;photoUrl&quot;: &quot;https://example.com/pizzas/margherita.jpg&quot;}' http://host.docker.internal:8080/api/pizzas"/>
-			<error type="error">Runtime Error
-
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
-
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py&quot;, line 129, in run_test
-        test_function(
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py&quot;, line 268, in test_func
-        def test_wrapper(*args: Any, **kwargs: Any) -&gt; Any:
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 229, in openapi_cases
-        body_result = draw(strategy)
-                      ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 103, in hybrid
-        base = draw(original_strategy) or {}
-               ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
-		</testcase>
-		<testcase name="PUT /api/pizzas/{id}" time="0.234760">
-			<failure type="failure" message="1. Test Case ID: vThU2L
+			<failure type="failure" message="1. Test Case ID: i7cIVQ
 
 - Response violates schema
 
-    &quot;2026-12-14T16:53:45.694533297&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-15T21:14:19.395175161&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -326,101 +391,63 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
     Value:
 
-        &quot;2026-12-14T16:53:45.694533297&quot;
+        &quot;2026-12-15T21:14:19.395175161&quot;
 
-[400] Bad Request:
+[404] Not Found:
 
-    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;size: must not be null&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:45.694533297&quot;,&quot;status&quot;:400}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:19.395175161&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
-    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Margherita&quot;, &quot;ingredients&quot;: &quot;Tomato, mozzarella, basil&quot;, &quot;pizzeriaId&quot;: 1, &quot;price&quot;: 12.5, &quot;isAvailable&quot;: true, &quot;photoUrl&quot;: &quot;https://example.com/pizzas/margherita.jpg&quot;}' http://host.docker.internal:8080/api/pizzas/1"/>
-			<error type="error">Runtime Error
+    curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Margherita&quot;, &quot;ingredients&quot;: &quot;Tomato, mozzarella, basil&quot;, &quot;pizzeriaId&quot;: 1, &quot;price&quot;: 12.5, &quot;size&quot;: &quot;medium&quot;, &quot;isAvailable&quot;: true, &quot;photoUrl&quot;: &quot;https://example.com/pizzas/margherita.jpg&quot;}' http://host.docker.internal:8080/api/pizzas
 
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
+2. Test Case ID: K8QVoY
 
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py&quot;, line 129, in run_test
-        test_function(
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py&quot;, line 268, in test_func
-        def test_wrapper(*args: Any, **kwargs: Any) -&gt; Any:
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 108, in openapi_cases
-        path_parameters_ = generate_parameter(
-                           ^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 700, in generate_parameter
-        value, metadata = get_parameters_value(
-                          ^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 628, in get_parameters_value
-        result = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 103, in hybrid
-        base = draw(original_strategy) or {}
-               ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1483, in do_draw
-        result = self.do_filtered_draw(data)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1498, in do_filtered_draw
-        value = data.draw(self.filtered_strategy)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 177, in biased
-        params = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 230, in with_parameter_examples
-        result = draw(original_strategy)
-                 ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
-		</testcase>
-		<testcase name="PUT /api/pizzerias/{id}" time="0.156707">
-			<failure type="failure" message="1. Test Case ID: ntG1P9
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:33.623483298&quot;,&quot;status&quot;:400}`
+
+Reproduce with:
+
+    curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;&quot;, &quot;pizzeriaId&quot;: 294, &quot;price&quot;: 0.0, &quot;size&quot;: &quot;large&quot;}' http://host.docker.internal:8080/api/pizzas
+
+3. Test Case ID: ms2zvB
 
 - Response violates schema
 
-    &quot;2026-12-14T16:53:46.418970766&quot; is not a &quot;date-time&quot;
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/ingredients:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Ingredient list or description&quot;,
+            &quot;example&quot;: &quot;Tomato, mozzarella, basil&quot;
+        }
+
+    Value:
+
+        null
+
+[201] Created:
+
+    `{&quot;id&quot;:7,&quot;name&quot;:&quot;ÝºK¸]$åèß\u0019ï񀠼i&quot;,&quot;ingredients&quot;:null,&quot;price&quot;:0.5,&quot;size&quot;:&quot;medium&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:null,&quot;pizzeriaId&quot;:250}`
+
+Reproduce with:
+
+    curl -X POST -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;\u00dd\u00baK\u00b8]$\u00e5\u00e8\u00df\u0019\u00ef\ud8c2\udc3ci&quot;, &quot;pizzeriaId&quot;: 250, &quot;price&quot;: 0.5, &quot;size&quot;: &quot;medium&quot;}' http://host.docker.internal:8080/api/pizzas"/>
+		</testcase>
+		<testcase name="PUT /api/pizzas/{id}" time="9.026994">
+			<failure type="failure" message="1. Test Case ID: yjmqZH
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.878511019&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -433,101 +460,318 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
     Value:
 
-        &quot;2026-12-14T16:53:46.418970766&quot;
+        &quot;2026-12-15T21:14:20.878511019&quot;
 
-[400] Bad Request:
+[404] Not Found:
 
-    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:46.418970766&quot;,&quot;status&quot;:400}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.878511019&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
-    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias/1"/>
-			<error type="error">Runtime Error
-
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
-
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py&quot;, line 129, in run_test
-        test_function(
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py&quot;, line 268, in test_func
-        def test_wrapper(*args: Any, **kwargs: Any) -&gt; Any:
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 108, in openapi_cases
-        path_parameters_ = generate_parameter(
-                           ^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 700, in generate_parameter
-        value, metadata = get_parameters_value(
-                          ^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 628, in get_parameters_value
-        result = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 103, in hybrid
-        base = draw(original_strategy) or {}
-               ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1483, in do_draw
-        result = self.do_filtered_draw(data)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1498, in do_filtered_draw
-        value = data.draw(self.filtered_strategy)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 177, in biased
-        params = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 230, in with_parameter_examples
-        result = draw(original_strategy)
-                 ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
-		</testcase>
-		<testcase name="GET /api/pizzas" time="0.071428">
-			<failure type="failure" message="1. Test Case ID: Y4fa12
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Margherita&quot;, &quot;ingredients&quot;: &quot;Tomato, mozzarella, basil&quot;, &quot;pizzeriaId&quot;: 1, &quot;price&quot;: 12.5, &quot;size&quot;: &quot;medium&quot;, &quot;isAvailable&quot;: true, &quot;photoUrl&quot;: &quot;https://example.com/pizzas/margherita.jpg&quot;}' http://host.docker.internal:8080/api/pizzas/1"/>
+			<failure type="failure" message="1. Test Case ID: yjmqZH
 
 - Response violates schema
 
-    &quot;2026-12-14T16:50:24&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-15T21:14:20.878511019&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.878511019&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.878511019&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Margherita&quot;, &quot;ingredients&quot;: &quot;Tomato, mozzarella, basil&quot;, &quot;pizzeriaId&quot;: 1, &quot;price&quot;: 12.5, &quot;size&quot;: &quot;medium&quot;, &quot;isAvailable&quot;: true, &quot;photoUrl&quot;: &quot;https://example.com/pizzas/margherita.jpg&quot;}' http://host.docker.internal:8080/api/pizzas/1"/>
+			<failure type="failure" message="1. Test Case ID: yjmqZH
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.878511019&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.878511019&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.878511019&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Margherita&quot;, &quot;ingredients&quot;: &quot;Tomato, mozzarella, basil&quot;, &quot;pizzeriaId&quot;: 1, &quot;price&quot;: 12.5, &quot;size&quot;: &quot;medium&quot;, &quot;isAvailable&quot;: true, &quot;photoUrl&quot;: &quot;https://example.com/pizzas/margherita.jpg&quot;}' http://host.docker.internal:8080/api/pizzas/1
+
+2. Test Case ID: NPaFxQ
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;error&quot;:&quot;Bad Request&quot;,&quot;message&quot;:&quot;name: must not be blank&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:42.553754384&quot;,&quot;status&quot;:400}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;&quot;, &quot;pizzeriaId&quot;: 0, &quot;price&quot;: 0.0, &quot;size&quot;: &quot;large&quot;}' http://host.docker.internal:8080/api/pizzas/3"/>
+		</testcase>
+		<testcase name="PUT /api/pizzerias/{id}" time="11.759660">
+			<failure type="failure" message="1. Test Case ID: rxhczg
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:19&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/createdAt:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Creation timestamp&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:19&quot;
+
+[200] OK:
+
+    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:14:19&quot;}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias/321
+
+2. Test Case ID: KZUjHZ
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.893633847&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.893633847&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.893633847&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias/1"/>
+			<failure type="failure" message="1. Test Case ID: rxhczg
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:19&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/createdAt:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Creation timestamp&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:19&quot;
+
+[200] OK:
+
+    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:14:19&quot;}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias/321
+
+2. Test Case ID: KZUjHZ
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.893633847&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.893633847&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.893633847&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias/1"/>
+			<failure type="failure" message="1. Test Case ID: rxhczg
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:19&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/createdAt:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Creation timestamp&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:19&quot;
+
+[200] OK:
+
+    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:14:19&quot;}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias/321
+
+2. Test Case ID: KZUjHZ
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.893633847&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.893633847&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.893633847&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Napoli Centrale&quot;, &quot;address&quot;: 123, &quot;phone&quot;: &quot;+351912345678&quot;}' http://host.docker.internal:8080/api/pizzerias/1
+
+3. Test Case ID: jOcNiI
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `{&quot;id&quot;:294,&quot;name&quot;:&quot;\u0000&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:12:02&quot;}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;\u0000&quot;}' http://host.docker.internal:8080/api/pizzerias/294
+
+4. Test Case ID: iTrQqq
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/phone:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Contact phone number&quot;,
+            &quot;example&quot;: &quot;+351912345678&quot;
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `{&quot;id&quot;:286,&quot;name&quot;:&quot;http://www.google.com:80/&quot;,&quot;address&quot;:&quot;&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:12:02&quot;}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;http://www.google.com:80/&quot;, &quot;&quot;: [[]], &quot;\u008b&quot;: {}, &quot;address&quot;: &quot;&quot;}' http://host.docker.internal:8080/api/pizzerias/286
+
+5. Test Case ID: s7KG7k
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+    Hint: The request body contains 2 additional properties not defined in the schema (``, `Z%½詝ÉÓP󯊛򫒡`). The server likely rejects unexpected fields. Add `additionalProperties: false` to your schema to prevent this.
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:14:52.065Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/168&quot;}`
+
+Reproduce with:
+
+    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;=&quot;, &quot;Z%\u00bd\u8a5d\u00c9\u00d3P\u0016\udb7c\ude9b\uda6d\udca1\u001a&quot;: [{&quot;a\nb\rc\u0085d\u000be\ff\u2028g\u2029h\r\ni&quot;: &quot;\u009d^\u008fS\ud88b\udd6e\u00da%\u00fe\u00fc\uda35\ude9e\u00c1K&quot;, &quot;&quot;: 5.3569290663024184e+16, &quot;5,\u00f1\u0084\u00ca\ud804\udcac\ud8b0\udec31\u00ceK\u00f1\u00f0|\uda96\udf35\uda0c\udccey&quot;: &quot;\u00f3\u00ee\u0000y\u0007\udb2a\udc2d&quot;}, {&quot;,&quot;: null}], &quot;&quot;: null}' http://host.docker.internal:8080/api/pizzerias/168"/>
+		</testcase>
+		<testcase name="GET /api/pizzas" time="5.159081">
+			<failure type="failure" message="1. Test Case ID: IHYPyA
+
+- Response violates schema
+
+    &quot;2026-12-15T21:10:53&quot; is not a &quot;date-time&quot;
 
     Schema at /components/schemas/Pizza/properties/createdAt:
 
@@ -540,7 +784,7 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
     Value:
 
-        &quot;2026-12-14T16:50:24&quot;
+        &quot;2026-12-15T21:10:53&quot;
 
 - API accepted schema-violating request
 
@@ -550,78 +794,152 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [200] OK:
 
-    `[{&quot;id&quot;:3,&quot;name&quot;:&quot;Pepperoni&quot;,&quot;ingredients&quot;:&quot;Tomato, mozzarella, pepperoni&quot;,&quot;price&quot;:11.00,&quot;size&quot;:&quot;large&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:&quot;https://images.unsplash.com/photo-1513104890138-7c749659a591&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:4,&quot;name&quot;:&quot;Quattro Formaggi&quot;,&quot;ingredients&quot;:&quot;Mozzarella, gorgonzola, parmesan, provolone&quot;,&quot;price&quot;:12.40,&quot;size&quot;:&quot;medium&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:5,&quot;name&quot;:&quot;Vegetariana&quot;,&quot;ingredients&quot;:&quot;Tomato, mozza // Output truncated...`
+    `[{&quot;id&quot;:3,&quot;name&quot;:&quot;Pepperoni&quot;,&quot;ingredients&quot;:&quot;Tomato, mozzarella, pepperoni&quot;,&quot;price&quot;:11.00,&quot;size&quot;:&quot;large&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:&quot;https://images.unsplash.com/photo-1513104890138-7c749659a591&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:4,&quot;name&quot;:&quot;Quattro Formaggi&quot;,&quot;ingredients&quot;:&quot;Mozzarella, gorgonzola, parmesan, provolone&quot;,&quot;price&quot;:12.40,&quot;size&quot;:&quot;medium&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:5,&quot;name&quot;:&quot;Vegetariana&quot;,&quot;ingredients&quot;:&quot;Tomato, mozza // Output truncated...`
 
 Reproduce with:
 
     curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId='"/>
-			<error type="error">Runtime Error
+			<failure type="failure" message="1. Test Case ID: IHYPyA
 
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
+- Response violates schema
 
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py&quot;, line 129, in run_test
-        test_function(
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py&quot;, line 268, in test_func
-        def test_wrapper(*args: Any, **kwargs: Any) -&gt; Any:
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 144, in openapi_cases
-        query_ = generate_parameter(
-                 ^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 700, in generate_parameter
-        value, metadata = get_parameters_value(
-                          ^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 628, in get_parameters_value
-        result = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 103, in hybrid
-        base = draw(original_strategy) or {}
-               ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1483, in do_draw
-        result = self.do_filtered_draw(data)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1498, in do_filtered_draw
-        value = data.draw(self.filtered_strategy)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 230, in with_parameter_examples
-        result = draw(original_strategy)
-                 ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
+    &quot;2026-12-15T21:10:53&quot; is not a &quot;date-time&quot;
+
+    Schema at /components/schemas/Pizza/properties/createdAt:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Creation timestamp&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:10:53&quot;
+
+- API accepted schema-violating request
+
+    Invalid data should have been rejected
+    Expected: 400, 401, 403, 404, 406, 422, 428, 5xx
+    Invalid component: parameter `pizzeriaId` in query - incorrect type
+
+[200] OK:
+
+    `[{&quot;id&quot;:3,&quot;name&quot;:&quot;Pepperoni&quot;,&quot;ingredients&quot;:&quot;Tomato, mozzarella, pepperoni&quot;,&quot;price&quot;:11.00,&quot;size&quot;:&quot;large&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:&quot;https://images.unsplash.com/photo-1513104890138-7c749659a591&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:4,&quot;name&quot;:&quot;Quattro Formaggi&quot;,&quot;ingredients&quot;:&quot;Mozzarella, gorgonzola, parmesan, provolone&quot;,&quot;price&quot;:12.40,&quot;size&quot;:&quot;medium&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;,&quot;pizzeriaId&quot;:2},{&quot;id&quot;:5,&quot;name&quot;:&quot;Vegetariana&quot;,&quot;ingredients&quot;:&quot;Tomato, mozza // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId='
+
+2. Test Case ID: uDUqPH
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizza/properties/photoUrl:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;format&quot;: &quot;uri&quot;,
+            &quot;description&quot;: &quot;Photo URL&quot;,
+            &quot;example&quot;: &quot;https://example.com/pizzas/margherita.jpg&quot;
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:5,&quot;name&quot;:&quot;Vegetariana&quot;,&quot;ingredients&quot;:&quot;Tomato, mozzarella, peppers, onion, olives&quot;,&quot;price&quot;:9.90,&quot;size&quot;:&quot;small&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;,&quot;pizzeriaId&quot;:3},{&quot;id&quot;:6,&quot;name&quot;:&quot;Diavola&quot;,&quot;ingredients&quot;:&quot;Tomato, mozzarella, spicy salami&quot;,&quot;price&quot;:11.80,&quot;size&quot;:&quot;medium&quot;,&quot;isAvailable&quot;:false,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;,&quot;pizzeriaId&quot;:3}]`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=3'
+
+3. Test Case ID: k0CeAd
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizza/properties/ingredients:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Ingredient list or description&quot;,
+            &quot;example&quot;: &quot;Tomato, mozzarella, basil&quot;
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:11,&quot;name&quot;:&quot;V­iõD\&quot;\u0016Ì\f²Í\r&quot;,&quot;ingredients&quot;:null,&quot;price&quot;:0.00,&quot;size&quot;:&quot;large&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:14:35&quot;,&quot;pizzeriaId&quot;:294},{&quot;id&quot;:14,&quot;name&quot;:&quot;\u0000Ggêl񗪋􉈮LÄ3\u0010Ae𡈆&quot;,&quot;ingredients&quot;:null,&quot;price&quot;:0.00,&quot;size&quot;:&quot;large&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:14:36&quot;,&quot;pizzeriaId&quot;:294},{&quot;id&quot;:15,&quot;name&quot;:&quot;&quot;,&quot;ingredients&quot;:null,&quot;price&quot;:0.00,&quot;size&quot;:&quot;large&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:14:37&quot;,&quot;pizzeriaId&quot;:294},{&quot;id&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=294'"/>
 		</testcase>
-		<testcase name="GET /api/pizzas/{id}" time="0.063364">
-			<failure type="failure" message="1. Test Case ID: fv6nh5
+		<testcase name="GET /api/pizzas/{id}" time="4.877186">
+			<failure type="failure" message="1. Test Case ID: UThIOD
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.918613671&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.918613671&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.918613671&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzas/1"/>
+			<failure type="failure" message="1. Test Case ID: UThIOD
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.918613671&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.918613671&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.918613671&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzas/1
+
+2. Test Case ID: 2OsQXw
 
 - Undocumented HTTP status code
 
@@ -630,17 +948,127 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [400] Bad Request:
 
-    `{&quot;timestamp&quot;:&quot;2026-12-14T16:53:47.048Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:14:24.555Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzas/null%2Cnull"/>
+			<failure type="failure" message="1. Test Case ID: UThIOD
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.918613671&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.918613671&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.918613671&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzas/1
+
+2. Test Case ID: 2OsQXw
+
+- Undocumented HTTP status code
+
+    Received: 400
+    Documented: 200, 404
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:14:24.555Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzas/null%2Cnull
 
-2. Test Case ID: fJedVM
+3. Test Case ID: Y9QAjV
 
 - Response violates schema
 
-    &quot;2026-12-14T16:53:47.060508324&quot; is not a &quot;date-time&quot;
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/ingredients:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Ingredient list or description&quot;,
+            &quot;example&quot;: &quot;Tomato, mozzarella, basil&quot;
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `{&quot;id&quot;:35,&quot;name&quot;:&quot;&quot;,&quot;ingredients&quot;:null,&quot;price&quot;:0.00,&quot;size&quot;:&quot;large&quot;,&quot;isAvailable&quot;:true,&quot;photoUrl&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:14:38&quot;,&quot;pizzeriaId&quot;:294}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzas/35
+
+4. Test Case ID: 3ies5N
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:08.664Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/-108723638257912584981184512&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzas/-108723638257912584981184512"/>
+		</testcase>
+		<testcase name="GET /api/pizzerias/{id}" time="4.111905">
+			<failure type="failure" message="1. Test Case ID: rmyHnJ
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:19&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/createdAt:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Creation timestamp&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:19&quot;
+
+[200] OK:
+
+    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:14:19&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/321
+
+2. Test Case ID: SxcUbS
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.932200577&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -653,97 +1081,70 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-14T16:53:47.060508324&quot;
+        &quot;2026-12-15T21:14:20.932200577&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:47.060508324&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.932200577&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
-    curl -X GET http://host.docker.internal:8080/api/pizzas/1"/>
-			<error type="error">Runtime Error
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/1"/>
+			<failure type="failure" message="1. Test Case ID: rmyHnJ
 
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
+- Response violates schema
 
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py&quot;, line 129, in run_test
-        test_function(
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py&quot;, line 268, in test_func
-        def test_wrapper(*args: Any, **kwargs: Any) -&gt; Any:
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 108, in openapi_cases
-        path_parameters_ = generate_parameter(
-                           ^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 700, in generate_parameter
-        value, metadata = get_parameters_value(
-                          ^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 628, in get_parameters_value
-        result = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 103, in hybrid
-        base = draw(original_strategy) or {}
-               ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1483, in do_draw
-        result = self.do_filtered_draw(data)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1498, in do_filtered_draw
-        value = data.draw(self.filtered_strategy)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 177, in biased
-        params = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 230, in with_parameter_examples
-        result = draw(original_strategy)
-                 ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
-		</testcase>
-		<testcase name="GET /api/pizzerias/{id}" time="0.093474">
-			<failure type="failure" message="1. Test Case ID: 5jIs8w
+    &quot;2026-12-15T21:14:19&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/createdAt:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Creation timestamp&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:19&quot;
+
+[200] OK:
+
+    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:14:19&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/321
+
+2. Test Case ID: SxcUbS
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.932200577&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.932200577&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.932200577&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/1
+
+3. Test Case ID: N8symB
 
 - Undocumented HTTP status code
 
@@ -752,17 +1153,138 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [400] Bad Request:
 
-    `{&quot;timestamp&quot;:&quot;2026-12-14T16:53:47.601Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:14:25.415Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/null%2Cnull"/>
+			<failure type="failure" message="1. Test Case ID: rmyHnJ
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:19&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/createdAt:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Creation timestamp&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:19&quot;
+
+[200] OK:
+
+    `{&quot;id&quot;:321,&quot;name&quot;:&quot;Napoli Centrale&quot;,&quot;address&quot;:&quot;123&quot;,&quot;phone&quot;:&quot;+351912345678&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:14:19&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/321
+
+2. Test Case ID: SxcUbS
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.932200577&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.932200577&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.932200577&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/1
+
+3. Test Case ID: N8symB
+
+- Undocumented HTTP status code
+
+    Received: 400
+    Documented: 200, 404
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:14:25.415Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzerias/null%2Cnull
 
-2. Test Case ID: axZV01
+4. Test Case ID: jJwCL4
 
 - Response violates schema
 
-    &quot;2026-12-14T16:53:47.612850731&quot; is not a &quot;date-time&quot;
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `{&quot;id&quot;:3,&quot;name&quot;:&quot;\u0000&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:10:53&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/3
+
+5. Test Case ID: B7EcnD
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /properties/phone:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Contact phone number&quot;,
+            &quot;example&quot;: &quot;+351912345678&quot;
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `{&quot;id&quot;:309,&quot;name&quot;:&quot;\\\b򹚱t𢪈󅕐!𫀛_Â&quot;,&quot;address&quot;:&quot;&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:12:02&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/309"/>
+		</testcase>
+		<testcase name="DELETE /api/pizzas/{id}" time="3.832658">
+			<failure type="failure" message="1. Test Case ID: FyQh6H
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.940049869&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -775,97 +1297,43 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-14T16:53:47.612850731&quot;
+        &quot;2026-12-15T21:14:20.940049869&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:47.612850731&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.940049869&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
-    curl -X GET http://host.docker.internal:8080/api/pizzerias/1"/>
-			<error type="error">Runtime Error
+    curl -X DELETE http://host.docker.internal:8080/api/pizzas/1"/>
+			<failure type="failure" message="1. Test Case ID: FyQh6H
 
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
+- Response violates schema
 
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py&quot;, line 129, in run_test
-        test_function(
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py&quot;, line 268, in test_func
-        def test_wrapper(*args: Any, **kwargs: Any) -&gt; Any:
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 108, in openapi_cases
-        path_parameters_ = generate_parameter(
-                           ^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 700, in generate_parameter
-        value, metadata = get_parameters_value(
-                          ^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 628, in get_parameters_value
-        result = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 103, in hybrid
-        base = draw(original_strategy) or {}
-               ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1483, in do_draw
-        result = self.do_filtered_draw(data)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1498, in do_filtered_draw
-        value = data.draw(self.filtered_strategy)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 177, in biased
-        params = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 230, in with_parameter_examples
-        result = draw(original_strategy)
-                 ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
-		</testcase>
-		<testcase name="DELETE /api/pizzas/{id}" time="0.110819">
-			<failure type="failure" message="1. Test Case ID: 1Hba1v
+    &quot;2026-12-15T21:14:20.940049869&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.940049869&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.940049869&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X DELETE http://host.docker.internal:8080/api/pizzas/1
+
+2. Test Case ID: OjHWfG
 
 - Undocumented HTTP status code
 
@@ -874,17 +1342,74 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [400] Bad Request:
 
-    `{&quot;timestamp&quot;:&quot;2026-12-14T16:53:48.149Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:14:26.266Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
+
+Reproduce with:
+
+    curl -X DELETE http://host.docker.internal:8080/api/pizzas/null%2Cnull"/>
+			<failure type="failure" message="1. Test Case ID: FyQh6H
+
+- Response violates schema
+
+    &quot;2026-12-15T21:14:20.940049869&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.940049869&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.940049869&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X DELETE http://host.docker.internal:8080/api/pizzas/1
+
+2. Test Case ID: OjHWfG
+
+- Undocumented HTTP status code
+
+    Received: 400
+    Documented: 204, 404
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:14:26.266Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/null%2Cnull&quot;}`
 
 Reproduce with:
 
     curl -X DELETE http://host.docker.internal:8080/api/pizzas/null%2Cnull
 
-2. Test Case ID: Tic2YV
+3. Test Case ID: 6OXj43
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:18.775Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas/68177513263926890853302272&quot;}`
+
+Reproduce with:
+
+    curl -X DELETE http://host.docker.internal:8080/api/pizzas/68177513263926890853302272"/>
+		</testcase>
+		<testcase name="DELETE /api/pizzerias/{id}" time="4.207657">
+			<failure type="failure" message="1. Test Case ID: LVwFpk
 
 - Response violates schema
 
-    &quot;2026-12-14T16:53:48.161459933&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-15T21:14:20.954523828&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -897,97 +1422,43 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-14T16:53:48.161459933&quot;
+        &quot;2026-12-15T21:14:20.954523828&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizza with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:48.161459933&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.954523828&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
-    curl -X DELETE http://host.docker.internal:8080/api/pizzas/1"/>
-			<error type="error">Runtime Error
+    curl -X DELETE http://host.docker.internal:8080/api/pizzerias/1"/>
+			<failure type="failure" message="1. Test Case ID: LVwFpk
 
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
+- Response violates schema
 
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py&quot;, line 129, in run_test
-        test_function(
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py&quot;, line 268, in test_func
-        def test_wrapper(*args: Any, **kwargs: Any) -&gt; Any:
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 108, in openapi_cases
-        path_parameters_ = generate_parameter(
-                           ^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 700, in generate_parameter
-        value, metadata = get_parameters_value(
-                          ^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 628, in get_parameters_value
-        result = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 103, in hybrid
-        base = draw(original_strategy) or {}
-               ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1483, in do_draw
-        result = self.do_filtered_draw(data)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1498, in do_filtered_draw
-        value = data.draw(self.filtered_strategy)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 177, in biased
-        params = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 230, in with_parameter_examples
-        result = draw(original_strategy)
-                 ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
-		</testcase>
-		<testcase name="DELETE /api/pizzerias/{id}" time="0.067415">
-			<failure type="failure" message="1. Test Case ID: MNTYPl
+    &quot;2026-12-15T21:14:20.954523828&quot; is not a &quot;date-time&quot;
+
+    Schema at /properties/timestamp:
+
+        {
+            &quot;format&quot;: &quot;date-time&quot;,
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Time when the error was generated&quot;,
+            &quot;example&quot;: &quot;2026-02-23T10:45:12.345&quot;
+        }
+
+    Value:
+
+        &quot;2026-12-15T21:14:20.954523828&quot;
+
+[404] Not Found:
+
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.954523828&quot;,&quot;status&quot;:404}`
+
+Reproduce with:
+
+    curl -X DELETE http://host.docker.internal:8080/api/pizzerias/1
+
+2. Test Case ID: efvGvT
 
 - Undocumented HTTP status code
 
@@ -996,17 +1467,16 @@ module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
 
 [400] Bad Request:
 
-    `{&quot;timestamp&quot;:&quot;2026-12-14T16:53:48.666Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:14:27.078Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
 
 Reproduce with:
 
-    curl -X DELETE http://host.docker.internal:8080/api/pizzerias/null%2Cnull
-
-2. Test Case ID: uLXo11
+    curl -X DELETE http://host.docker.internal:8080/api/pizzerias/null%2Cnull"/>
+			<failure type="failure" message="1. Test Case ID: LVwFpk
 
 - Response violates schema
 
-    &quot;2026-12-14T16:53:48.677224549&quot; is not a &quot;date-time&quot;
+    &quot;2026-12-15T21:14:20.954523828&quot; is not a &quot;date-time&quot;
 
     Schema at /properties/timestamp:
 
@@ -1019,150 +1489,33 @@ Reproduce with:
 
     Value:
 
-        &quot;2026-12-14T16:53:48.677224549&quot;
+        &quot;2026-12-15T21:14:20.954523828&quot;
 
 [404] Not Found:
 
-    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-14T16:53:48.677224549&quot;,&quot;status&quot;:404}`
+    `{&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;Pizzeria with id 1 was not found.&quot;,&quot;timestamp&quot;:&quot;2026-12-15T21:14:20.954523828&quot;,&quot;status&quot;:404}`
 
 Reproduce with:
 
-    curl -X DELETE http://host.docker.internal:8080/api/pizzerias/1"/>
-			<error type="error">Runtime Error
+    curl -X DELETE http://host.docker.internal:8080/api/pizzerias/1
 
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
+2. Test Case ID: efvGvT
 
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/unit/_executor.py&quot;, line 129, in run_test
-        test_function(
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/hypothesis/builder.py&quot;, line 268, in test_func
-        def test_wrapper(*args: Any, **kwargs: Any) -&gt; Any:
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 108, in openapi_cases
-        path_parameters_ = generate_parameter(
-                           ^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 700, in generate_parameter
-        value, metadata = get_parameters_value(
-                          ^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 628, in get_parameters_value
-        result = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 103, in hybrid
-        base = draw(original_strategy) or {}
-               ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1483, in do_draw
-        result = self.do_filtered_draw(data)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1498, in do_filtered_draw
-        value = data.draw(self.filtered_strategy)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 177, in biased
-        params = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 230, in with_parameter_examples
-        result = draw(original_strategy)
-                 ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
+- Undocumented HTTP status code
+
+    Received: 400
+    Documented: 204, 404
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:14:27.078Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/null%2Cnull&quot;}`
+
+Reproduce with:
+
+    curl -X DELETE http://host.docker.internal:8080/api/pizzerias/null%2Cnull"/>
 		</testcase>
-		<testcase name="Stateful tests" time="0.651321">
-			<failure type="failure" message="1. Test Case ID: r8YDpN
-
-- Response violates schema
-
-    null is not of type &quot;string&quot;
-
-    Schema at /properties/address:
-
-        {
-            &quot;type&quot;: &quot;string&quot;,
-            &quot;description&quot;: &quot;Street address&quot;,
-            &quot;example&quot;: 123
-        }
-
-    Value:
-
-        null
-
-[200] OK:
-
-    `{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;}`
-
-Reproduce with:
-
-    curl -X GET -H 'Content-Type: application/json' http://host.docker.internal:8080/api/pizzerias
-    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Roma Antica&quot;}' http://host.docker.internal:8080/api/pizzerias/2"/>
-			<failure type="failure" message="1. Test Case ID: r8YDpN
-
-- Response violates schema
-
-    null is not of type &quot;string&quot;
-
-    Schema at /properties/address:
-
-        {
-            &quot;type&quot;: &quot;string&quot;,
-            &quot;description&quot;: &quot;Street address&quot;,
-            &quot;example&quot;: 123
-        }
-
-    Value:
-
-        null
-
-[200] OK:
-
-    `{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;}`
-
-Reproduce with:
-
-    curl -X GET -H 'Content-Type: application/json' http://host.docker.internal:8080/api/pizzerias
-    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Roma Antica&quot;}' http://host.docker.internal:8080/api/pizzerias/2
-
-2. Test Case ID: 2ubpcQ
+		<testcase name="Stateful tests" time="58.212182">
+			<failure type="failure" message="1. Test Case ID: wo6GGj
 
 - Response violates schema
 
@@ -1182,39 +1535,12 @@ Reproduce with:
 
 [200] OK:
 
-    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;http://www.google.com:80/&quot;,&quot;address&quot;: // Output truncated...`
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
-			<failure type="failure" message="1. Test Case ID: r8YDpN
-
-- Response violates schema
-
-    null is not of type &quot;string&quot;
-
-    Schema at /properties/address:
-
-        {
-            &quot;type&quot;: &quot;string&quot;,
-            &quot;description&quot;: &quot;Street address&quot;,
-            &quot;example&quot;: 123
-        }
-
-    Value:
-
-        null
-
-[200] OK:
-
-    `{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;}`
-
-Reproduce with:
-
-    curl -X GET -H 'Content-Type: application/json' http://host.docker.internal:8080/api/pizzerias
-    curl -X PUT -H 'Content-Type: application/json' -d '{&quot;name&quot;: &quot;Roma Antica&quot;}' http://host.docker.internal:8080/api/pizzerias/2
-
-2. Test Case ID: 2ubpcQ
+			<failure type="failure" message="1. Test Case ID: wo6GGj
 
 - Response violates schema
 
@@ -1234,83 +1560,866 @@ Reproduce with:
 
 [200] OK:
 
-    `[{&quot;id&quot;:2,&quot;name&quot;:&quot;Roma Antica&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Sicilia Slice&quot;,&quot;address&quot;:&quot;Praça do Mercado 5, Coimbra&quot;,&quot;phone&quot;:&quot;+351 239 300 300&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:50:24&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;http://www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-14T16:51:24&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;http://www.google.com:80/&quot;,&quot;address&quot;: // Output truncated...`
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
 
 Reproduce with:
 
     curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
-			<error type="error">Runtime Error
+			<failure type="failure" message="1. Test Case ID: wo6GGj
 
-module 'hypothesis.internal.conjecture.utils' has no attribute 'many'
+- Response violates schema
 
-    Traceback (most recent call last):
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/engine/run/stateful/_executor.py&quot;, line 225, in execute_state_machine_loop
-        InstrumentedStateMachine.run(settings=hypothesis_settings)
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/stateful/state_machine.py&quot;, line 280, in run
-        return run_state_machine_as_test(cls, settings=settings)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/generation/stateful/__init__.py&quot;, line 42, in run_state_machine_as_test
-        return _run_state_machine_as_test(state_machine_factory, settings=settings, _min_steps=2)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/stateful.py&quot;, line 308, in run_state_machine_as_test
-        state_machine_test()
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/stateful.py&quot;, line 154, in run_state_machine
-        @given(st.data())
-                   ^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/core.py&quot;, line 2359, in wrapped_test
-        raise the_error_hypothesis_found
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/stateful/__init__.py&quot;, line 219, in case_strategy_factory
-        return draw(strategies[GenerationMode.POSITIVE])
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 144, in openapi_cases
-        query_ = generate_parameter(
-                 ^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 700, in generate_parameter
-        value, metadata = get_parameters_value(
-                          ^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/_hypothesis.py&quot;, line 628, in get_parameters_value
-        result = draw(strategy)
-                 ^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1207, in do_draw
-        x = data.draw(self.mapped_strategy)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1483, in do_draw
-        result = self.do_filtered_draw(data)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/strategies.py&quot;, line 1498, in do_filtered_draw
-        value = data.draw(self.filtered_strategy)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/schemathesis/specs/openapi/adapter/parameters.py&quot;, line 230, in with_parameter_examples
-        result = draw(original_strategy)
-                 ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/internal/conjecture/data.py&quot;, line 1405, in draw
-        v = unwrapped.do_draw(self)
-            ^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis/strategies/_internal/core.py&quot;, line 2067, in do_draw
-        return self.definition(data.draw, *self.args, **self.kwargs)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      File &quot;/usr/local/lib/python3.12/site-packages/hypothesis_jsonschema/_from_schema.py&quot;, line 694, in from_object_schema
-        with cu.many(
-             ^^^^^^^
-    AttributeError: module 'hypothesis.internal.conjecture.utils' has no attribute 'many'</error>
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'
+
+3. Test Case ID: 6ijUhp
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:43.186Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/165273817714050642761015346855936&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/165273817714050642761015346855936"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'
+
+3. Test Case ID: 6ijUhp
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:43.186Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/165273817714050642761015346855936&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/165273817714050642761015346855936"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'
+
+3. Test Case ID: 6ijUhp
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:43.186Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/165273817714050642761015346855936&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/165273817714050642761015346855936"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'
+
+3. Test Case ID: 6ijUhp
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:43.186Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/165273817714050642761015346855936&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/165273817714050642761015346855936"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'
+
+3. Test Case ID: 6ijUhp
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:43.186Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/165273817714050642761015346855936&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/165273817714050642761015346855936
+
+4. Test Case ID: jHrsZV
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/phone:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Contact phone number&quot;,
+            &quot;example&quot;: &quot;+351912345678&quot;
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:79,&quot;name&quot;:&quot;ZAP\&quot; AND \&quot;1\&quot;=\&quot;1&quot;,&quot;address&quot;:&quot;¼&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:80,&quot;name&quot;:&quot;򡢹'Íã&lt;¡¦&quot;,&quot;address&quot;:&quot;&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:81,&quot;name&quot;:&quot;ZAP' UNION ALL select NULL -- &quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:82,&quot;name&quot;:&quot;ZAP\&quot; UNION ALL select NULL -- &quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:83,&quot;name&quot;:&quot;ZAP) UNION ALL select NULL -- &quot;,&quot;a // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'
+
+3. Test Case ID: 6ijUhp
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:43.186Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/165273817714050642761015346855936&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/165273817714050642761015346855936
+
+4. Test Case ID: jHrsZV
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/phone:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Contact phone number&quot;,
+            &quot;example&quot;: &quot;+351912345678&quot;
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:79,&quot;name&quot;:&quot;ZAP\&quot; AND \&quot;1\&quot;=\&quot;1&quot;,&quot;address&quot;:&quot;¼&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:80,&quot;name&quot;:&quot;򡢹'Íã&lt;¡¦&quot;,&quot;address&quot;:&quot;&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:81,&quot;name&quot;:&quot;ZAP' UNION ALL select NULL -- &quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:82,&quot;name&quot;:&quot;ZAP\&quot; UNION ALL select NULL -- &quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:83,&quot;name&quot;:&quot;ZAP) UNION ALL select NULL -- &quot;,&quot;a // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
+			<failure type="failure" message="1. Test Case ID: wo6GGj
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/address:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Street address&quot;,
+            &quot;example&quot;: 123
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:8,&quot;name&quot;:&quot;ª&quot;,&quot;address&quot;:null,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;http://www.google.com:80/search?q=ZAP&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:10,&quot;name&quot;:&quot;www.google.com/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;www.google.com:80/&quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:54&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;www.google.com&quot;,&quot;address&quot;:&quot; // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+
+2. Test Case ID: aEHUjd
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:33.849Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzas&quot;}`
+
+Reproduce with:
+
+    curl -X GET 'http://host.docker.internal:8080/api/pizzas?pizzeriaId=192183625047018962944'
+
+3. Test Case ID: 6ijUhp
+
+- API rejected schema-compliant request
+
+    Valid data should have been accepted
+    Expected: 2xx, 401, 403, 404, 409, 5xx
+
+[400] Bad Request:
+
+    `{&quot;timestamp&quot;:&quot;2026-12-15T21:15:43.186Z&quot;,&quot;status&quot;:400,&quot;error&quot;:&quot;Bad Request&quot;,&quot;path&quot;:&quot;/api/pizzerias/165273817714050642761015346855936&quot;}`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias
+    curl -X GET http://host.docker.internal:8080/api/pizzerias/165273817714050642761015346855936
+
+4. Test Case ID: jHrsZV
+
+- Response violates schema
+
+    null is not of type &quot;string&quot;
+
+    Schema at /components/schemas/Pizzeria/properties/phone:
+
+        {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Contact phone number&quot;,
+            &quot;example&quot;: &quot;+351912345678&quot;
+        }
+
+    Value:
+
+        null
+
+[200] OK:
+
+    `[{&quot;id&quot;:79,&quot;name&quot;:&quot;ZAP\&quot; AND \&quot;1\&quot;=\&quot;1&quot;,&quot;address&quot;:&quot;¼&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:80,&quot;name&quot;:&quot;򡢹'Íã&lt;¡¦&quot;,&quot;address&quot;:&quot;&quot;,&quot;phone&quot;:null,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:81,&quot;name&quot;:&quot;ZAP' UNION ALL select NULL -- &quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:82,&quot;name&quot;:&quot;ZAP\&quot; UNION ALL select NULL -- &quot;,&quot;address&quot;:&quot;688 Zaproxy Ridge&quot;,&quot;phone&quot;:&quot;9999999999&quot;,&quot;createdAt&quot;:&quot;2026-12-15T21:11:57&quot;},{&quot;id&quot;:83,&quot;name&quot;:&quot;ZAP) UNION ALL select NULL -- &quot;,&quot;a // Output truncated...`
+
+Reproduce with:
+
+    curl -X GET http://host.docker.internal:8080/api/pizzerias"/>
 		</testcase>
 	</testsuite>
 </testsuites>
