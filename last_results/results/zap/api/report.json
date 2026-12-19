@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.0",
-	"@generated": "Fri, 18 Dec 2026 07:45:14",
-	"created": "2026-12-18T07:45:14.564198101Z",
+	"@generated": "Sat, 19 Dec 2026 07:27:37",
+	"created": "2026-12-19T07:27:37.364552987Z",
 	"insights":[
 		{
 			"level": "Medium",
@@ -75,6 +75,14 @@
 			"key": "insight.endpoint.total",
 			"description": "Count of total endpoints",
 			"statistic": "36"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://host.docker.internal:8080",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "4"
 		}
 	],
 	"site":[ 
@@ -95,7 +103,7 @@
 					"desc": "<p>Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.</p>",
 					"instances":[ 
 						{
-							"id": "344",
+							"id": "38",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "DELETE",
@@ -105,9 +113,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "401",
-							"uri": "http://host.docker.internal:8080/api/pizzas?pizzeriaId=1",
-							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas (pizzeriaId)",
+							"id": "77",
+							"uri": "http://host.docker.internal:8080/api/pizzerias",
+							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias",
 							"method": "GET",
 							"param": "Cross-Origin-Resource-Policy",
 							"attack": "",
@@ -115,7 +123,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "362",
+							"id": "33",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "GET",
@@ -125,7 +133,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "395",
+							"id": "78",
 							"uri": "http://host.docker.internal:8080/api/pizzerias",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias ()({name,address,phone})",
 							"method": "POST",
@@ -135,7 +143,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "365",
+							"id": "36",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1 ()({name,address,phone})",
 							"method": "PUT",
@@ -165,7 +173,7 @@
 					"desc": "<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>",
 					"instances":[ 
 						{
-							"id": "398",
+							"id": "83",
 							"uri": "http://host.docker.internal:8080/api/pizzas?pizzeriaId=1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas (pizzeriaId)",
 							"method": "GET",
@@ -175,7 +183,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "397",
+							"id": "72",
 							"uri": "http://host.docker.internal:8080/api/pizzerias",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias",
 							"method": "GET",
@@ -185,7 +193,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "355",
+							"id": "27",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "GET",
@@ -195,7 +203,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "392",
+							"id": "71",
 							"uri": "http://host.docker.internal:8080/api/pizzerias",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias ()({name,address,phone})",
 							"method": "POST",
@@ -205,7 +213,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "354",
+							"id": "29",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1 ()({name,address,phone})",
 							"method": "PUT",
@@ -245,7 +253,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1740",
+							"id": "1736",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1\/",
 							"method": "DELETE",
@@ -255,7 +263,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1738",
+							"id": "1741",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1\/",
 							"method": "DELETE",
@@ -265,7 +273,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1302",
+							"id": "1300",
 							"uri": "http://host.docker.internal:8080/computeMetadata/v1/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/computeMetadata\/v1\/",
 							"method": "DELETE",
@@ -275,7 +283,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1293",
+							"id": "1292",
 							"uri": "http://host.docker.internal:8080/latest/meta-data/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/latest\/meta-data\/",
 							"method": "DELETE",
@@ -285,7 +293,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1333",
+							"id": "1335",
 							"uri": "http://host.docker.internal:8080/metadata/instance",
 							"nodeName": "http:\/\/host.docker.internal:8080\/metadata\/instance",
 							"method": "DELETE",
@@ -305,7 +313,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1309",
+							"id": "1307",
 							"uri": "http://host.docker.internal:8080/opc/v1/instance/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/opc\/v1\/instance\/",
 							"method": "DELETE",
@@ -315,7 +323,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1322",
+							"id": "1316",
 							"uri": "http://host.docker.internal:8080/opc/v2/instance/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/opc\/v2\/instance\/",
 							"method": "DELETE",
@@ -356,8 +364,8 @@
 						},
 						{
 							"id": "4",
-							"uri": "http://host.docker.internal:8080/5455489845955639157",
-							"nodeName": "http:\/\/host.docker.internal:8080\/5455489845955639157",
+							"uri": "http://host.docker.internal:8080/5073513097561732761",
+							"nodeName": "http:\/\/host.docker.internal:8080\/5073513097561732761",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -365,7 +373,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "12",
+							"id": "10",
 							"uri": "http://host.docker.internal:8080/api",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api",
 							"method": "GET",
@@ -386,8 +394,8 @@
 						},
 						{
 							"id": "5",
-							"uri": "http://host.docker.internal:8080/api/3542956346033004881",
-							"nodeName": "http:\/\/host.docker.internal:8080\/api\/3542956346033004881",
+							"uri": "http://host.docker.internal:8080/api/4592220997410425439",
+							"nodeName": "http:\/\/host.docker.internal:8080\/api\/4592220997410425439",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -415,7 +423,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1747",
+							"id": "1746",
 							"uri": "http://host.docker.internal:8080/api/pizzas/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/",
 							"method": "GET",
@@ -435,7 +443,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1746",
+							"id": "1747",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1\/",
 							"method": "GET",
@@ -446,8 +454,8 @@
 						},
 						{
 							"id": "6",
-							"uri": "http://host.docker.internal:8080/api/pizzas/8744109700852270956",
-							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/8744109700852270956",
+							"uri": "http://host.docker.internal:8080/api/pizzas/1662769972096500121",
+							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1662769972096500121",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -455,7 +463,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1969",
+							"id": "1970",
 							"uri": "http://host.docker.internal:8080/api/pizzas/actuator/health",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/actuator\/health",
 							"method": "GET",
@@ -465,7 +473,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1749",
+							"id": "1748",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/",
 							"method": "GET",
@@ -475,7 +483,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1750",
+							"id": "1749",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1\/",
 							"method": "GET",
@@ -486,8 +494,8 @@
 						},
 						{
 							"id": "7",
-							"uri": "http://host.docker.internal:8080/api/pizzerias/1175054736778132296",
-							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1175054736778132296",
+							"uri": "http://host.docker.internal:8080/api/pizzerias/4965082002661061304",
+							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/4965082002661061304",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -495,7 +503,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "81",
+							"id": "115",
 							"uri": "http://host.docker.internal:8080/api/pizzas",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas ()({name,ingredients,pizzeriaId,price,size,isAvailable,photoUrl})",
 							"method": "POST",
@@ -515,7 +523,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1739",
+							"id": "1740",
 							"uri": "http://host.docker.internal:8080/api/pizzas/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/ ()({name,ingredients,pizzeriaId,price,size,isAvailable,photoUrl})",
 							"method": "POST",
@@ -525,7 +533,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "97",
+							"id": "129",
 							"uri": "http://host.docker.internal:8080/api/pizzerias",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias ()({name,address,phone})",
 							"method": "POST",
@@ -535,7 +543,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1742",
+							"id": "1743",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/ ()({name,address,phone})",
 							"method": "POST",
@@ -545,7 +553,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "80",
+							"id": "121",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1 ()({name,ingredients,pizzeriaId,price,size,isAvailable,photoUrl})",
 							"method": "PUT",
@@ -565,7 +573,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1736",
+							"id": "1737",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1\/ ()({name,ingredients,pizzeriaId,price,size,isAvailable,photoUrl})",
 							"method": "PUT",
@@ -575,7 +583,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "98",
+							"id": "131",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1 ()({name,address,phone})",
 							"method": "PUT",
@@ -585,7 +593,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "11",
+							"id": "12",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1 ()({name,address,phone})",
 							"method": "PUT",
@@ -595,7 +603,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1737",
+							"id": "1738",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1/",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1\/ ()({name,address,phone})",
 							"method": "PUT",
@@ -625,7 +633,7 @@
 					"desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>",
 					"instances":[ 
 						{
-							"id": "391",
+							"id": "62",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1",
 							"method": "DELETE",
@@ -635,7 +643,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "342",
+							"id": "26",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "DELETE",
@@ -645,7 +653,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "393",
+							"id": "75",
 							"uri": "http://host.docker.internal:8080/api/pizzerias",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias ()({name,address,phone})",
 							"method": "POST",
@@ -655,7 +663,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "380",
+							"id": "64",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1 ()({name,ingredients,pizzeriaId,price,size,isAvailable,photoUrl})",
 							"method": "PUT",
@@ -665,7 +673,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "363",
+							"id": "32",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1 ()({name,address,phone})",
 							"method": "PUT",
@@ -695,7 +703,7 @@
 					"desc": "<p>Specifies how and where the data would be used. For instance, if the value is audio, then the requested resource must be audio data and not any other type of resource.</p>",
 					"instances":[ 
 						{
-							"id": "351",
+							"id": "46",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "DELETE",
@@ -705,7 +713,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "366",
+							"id": "50",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1",
 							"method": "GET",
@@ -715,7 +723,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "374",
+							"id": "53",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "GET",
@@ -725,7 +733,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "375",
+							"id": "49",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1 ()({name,address,phone})",
 							"method": "PUT",
@@ -755,7 +763,7 @@
 					"desc": "<p>Allows to differentiate between requests for navigating between HTML pages and requests for loading resources like images, audio etc.</p>",
 					"instances":[ 
 						{
-							"id": "349",
+							"id": "44",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "DELETE",
@@ -765,7 +773,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "361",
+							"id": "48",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1",
 							"method": "GET",
@@ -775,7 +783,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "372",
+							"id": "45",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "GET",
@@ -785,7 +793,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "371",
+							"id": "47",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1 ()({name,address,phone})",
 							"method": "PUT",
@@ -815,7 +823,7 @@
 					"desc": "<p>Specifies the relationship between request initiator's origin and target's origin.</p>",
 					"instances":[ 
 						{
-							"id": "348",
+							"id": "42",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "DELETE",
@@ -825,7 +833,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "360",
+							"id": "41",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1",
 							"method": "GET",
@@ -835,7 +843,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "368",
+							"id": "37",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "GET",
@@ -845,7 +853,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "370",
+							"id": "43",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1 ()({name,address,phone})",
 							"method": "PUT",
@@ -875,7 +883,7 @@
 					"desc": "<p>Specifies if a navigation request was initiated by a user.</p>",
 					"instances":[ 
 						{
-							"id": "353",
+							"id": "52",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "DELETE",
@@ -885,7 +893,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "367",
+							"id": "51",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1",
 							"method": "GET",
@@ -895,7 +903,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "376",
+							"id": "54",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "GET",
@@ -905,7 +913,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "378",
+							"id": "58",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1 ()({name,address,phone})",
 							"method": "PUT",
@@ -935,7 +943,7 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "400",
+							"id": "85",
 							"uri": "http://host.docker.internal:8080/api/pizzas?pizzeriaId=1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas (pizzeriaId)",
 							"method": "GET",
@@ -945,7 +953,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "356",
+							"id": "28",
 							"uri": "http://host.docker.internal:8080/api/pizzas/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas\/1",
 							"method": "GET",
@@ -955,7 +963,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "402",
+							"id": "76",
 							"uri": "http://host.docker.internal:8080/api/pizzerias",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias",
 							"method": "GET",
@@ -965,7 +973,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "359",
+							"id": "31",
 							"uri": "http://host.docker.internal:8080/api/pizzerias/1",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzerias\/1",
 							"method": "GET",
@@ -975,7 +983,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "412",
+							"id": "82",
 							"uri": "http://host.docker.internal:8080/api/pizzas",
 							"nodeName": "http:\/\/host.docker.internal:8080\/api\/pizzas ()({name,ingredients,pizzeriaId,price,size,isAvailable,photoUrl})",
 							"method": "POST",
